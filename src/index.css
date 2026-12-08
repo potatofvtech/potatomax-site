@@ -1,0 +1,95 @@
+@import "tailwindcss";
+
+/* The site is dark only. shadcn's `dark:` classes key off the class on <html>. */
+@custom-variant dark (&:where(.dark, .dark *));
+
+/* Dark utility look. Why dark, and why no light/dark toggle: PotatoMax is a Windows
+   settings tool, and a plain, dark system-tool look says "utility" before any copy
+   is read. It was picked over warm and neutral previews.
+   Warm near-black (not pure #000) keeps reading comfortable; one amber accent marks
+   what you act on (buy, switches, the 93). Plex is built for technical UI, and
+   Plex Mono sets tweak names apart the way setting names look in a tool. */
+:root {
+  --background: #121110;
+  --foreground: #ece8e1;
+  --card: #1b1a18;
+  --card-foreground: #ece8e1;
+  --muted: #24221f;
+  --muted-foreground: #a8a199;
+  --primary: #e8a33d;
+  --primary-foreground: #121110;
+  --secondary: #24221f;
+  --secondary-foreground: #ece8e1;
+  --accent: #2c2a27;
+  --accent-foreground: #ece8e1;
+  --border: #2f2c29;
+  --input: #3d3a36;
+  --ring: #e8a33d;
+  --primary-ink: #e8a33d;
+  --destructive: #f97066;
+  --radius: 4px;
+  --ff-display: "IBM Plex Sans", system-ui, sans-serif;
+  --ff-body: "IBM Plex Sans", system-ui, sans-serif;
+  --ff-label: "IBM Plex Mono", ui-monospace, monospace;
+  --display-weight: 600;
+  --display-tracking: -0.025em;
+  color-scheme: dark;
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-card: var(--card);
+  --color-card-foreground: var(--card-foreground);
+  --color-muted: var(--muted);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-primary: var(--primary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-secondary: var(--secondary);
+  --color-secondary-foreground: var(--secondary-foreground);
+  --color-accent: var(--accent);
+  --color-accent-foreground: var(--accent-foreground);
+  --color-border: var(--border);
+  --color-input: var(--input);
+  --color-ring: var(--ring);
+  --color-primary-ink: var(--primary-ink);
+  --color-destructive: var(--destructive);
+  --radius-sm: calc(var(--radius) - 6px);
+  --radius-md: calc(var(--radius) - 4px);
+  --radius-lg: var(--radius);
+  --radius-xl: calc(var(--radius) + 6px);
+}
+
+@layer base {
+  * {
+    border-color: var(--border);
+  }
+  html {
+    scroll-behavior: smooth;
+  }
+  @media (prefers-reduced-motion: reduce) {
+    html {
+      scroll-behavior: auto;
+    }
+  }
+  body {
+    background: var(--background);
+    color: var(--foreground);
+    font-family: var(--ff-body);
+    -webkit-font-smoothing: antialiased;
+  }
+  :focus-visible {
+    outline: 2px solid var(--ring);
+    outline-offset: 3px;
+  }
+}
+
+@utility font-display {
+  font-family: var(--ff-display);
+  font-weight: var(--display-weight);
+  letter-spacing: var(--display-tracking);
+}
+
+@utility font-label {
+  font-family: var(--ff-label);
+}
