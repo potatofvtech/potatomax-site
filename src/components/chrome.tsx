@@ -3,18 +3,24 @@ import { BUY_HREF, HAS_STORE, PRICE, SUPPORT_EMAIL } from "@/content";
 import { cn } from "@/lib/utils";
 import { Toaster as Sonner } from "sonner";
 
-export function BuyButton({ short = false, className }: { short?: boolean; className?: string }) {
-  const label = HAS_STORE
-    ? short
-      ? `Buy for $${PRICE}`
-      : `Buy PotatoMax for $${PRICE}`
-    : short
-      ? "Email to buy"
-      : "Email us to buy";
+export function BuyButton({ className }: { className?: string }) {
+  const label = HAS_STORE ? `Buy for $${PRICE}` : "Email us to buy";
   return (
     <Button asChild size="lg" className={className}>
       <a href={BUY_HREF}>{label}</a>
     </Button>
+  );
+}
+
+// Says what the buy button does while it is still a mailto link, and gives the address
+// for PCs with no email app, where clicking the button does nothing. Hidden once STORE_URL is set.
+export function BuyNote({ className }: { className?: string }) {
+  if (HAS_STORE) return null;
+  return (
+    <p className={cn("text-sm text-muted-foreground [overflow-wrap:anywhere]", className)}>
+      The button opens your email app. If nothing opens, write to{" "}
+      <span className="select-all text-foreground">{SUPPORT_EMAIL}</span>.
+    </p>
   );
 }
 
@@ -45,14 +51,14 @@ export function Header({ home = true }: { home?: boolean }) {
         <a href={`${base}#support`} className={cn(navLink, "hidden sm:inline-flex")}>
           Support
         </a>
-        <BuyButton short className="ml-2" />
+        <BuyButton className="ml-2" />
       </nav>
     </header>
   );
 }
 
 export function Footer() {
-  const link = "inline-flex min-h-11 items-center hover:text-foreground transition-colors";
+  const link = "inline-flex min-h-11 items-center [overflow-wrap:anywhere] hover:text-foreground transition-colors";
   return (
     <footer className="border-t">
       <div className="mx-auto flex w-full max-w-6xl flex-col gap-2 px-5 py-6 text-sm text-muted-foreground sm:flex-row sm:items-center sm:justify-between sm:px-8">

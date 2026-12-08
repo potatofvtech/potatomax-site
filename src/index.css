@@ -7,8 +7,8 @@
    settings tool, and a plain, dark system-tool look says "utility" before any copy
    is read. It was picked over warm and neutral previews.
    Warm near-black (not pure #000) keeps reading comfortable; one amber accent marks
-   what you act on (buy, switches, the 93). Plex is built for technical UI, and
-   Plex Mono sets tweak names apart the way setting names look in a tool. */
+   what you act on (buy, switches, the 93). One family, IBM Plex Sans, built for
+   technical UI. Tweak names stay in the sans because they are plain words, not code. */
 :root {
   --background: #121110;
   --foreground: #ece8e1;
@@ -30,7 +30,6 @@
   --radius: 4px;
   --ff-display: "IBM Plex Sans", system-ui, sans-serif;
   --ff-body: "IBM Plex Sans", system-ui, sans-serif;
-  --ff-label: "IBM Plex Mono", ui-monospace, monospace;
   --display-weight: 600;
   --display-tracking: -0.025em;
   color-scheme: dark;
@@ -76,7 +75,20 @@
     background: var(--background);
     color: var(--foreground);
     font-family: var(--ff-body);
+    line-height: 1.55;
     -webkit-font-smoothing: antialiased;
+    font-synthesis: none;
+  }
+  html {
+    scrollbar-color: var(--input) var(--background);
+  }
+  ::selection {
+    background: rgb(232 163 61 / 0.32);
+    color: var(--foreground);
+  }
+  input,
+  textarea {
+    caret-color: var(--primary);
   }
   :focus-visible {
     outline: 2px solid var(--ring);
@@ -90,6 +102,30 @@
   letter-spacing: var(--display-tracking);
 }
 
-@utility font-label {
-  font-family: var(--ff-label);
+/* Type roles. Names say the job, not the size.
+   hero: the one h1 on the home page. section: every h2 that opens a section, and
+   the h1 on legal pages. lead: the paragraph under a hero or section heading. */
+@utility type-hero {
+  font-family: var(--ff-display);
+  font-weight: var(--display-weight);
+  letter-spacing: var(--display-tracking);
+  font-size: clamp(2.75rem, 1.6rem + 4.2vw, 4.75rem);
+  line-height: 1.02;
+  text-wrap: balance;
+}
+
+@utility type-section {
+  font-family: var(--ff-display);
+  font-weight: var(--display-weight);
+  letter-spacing: -0.02em;
+  font-size: clamp(2rem, 1.55rem + 1.5vw, 2.75rem);
+  line-height: 1.1;
+  text-wrap: balance;
+}
+
+@utility type-lead {
+  font-size: 1.125rem;
+  line-height: 1.6;
+  color: var(--muted-foreground);
+  text-wrap: pretty;
 }
