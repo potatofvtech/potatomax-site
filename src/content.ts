@@ -9,7 +9,7 @@ export const SUPPORT_EMAIL = "support@example.com";
 
 // Draft headline: confirm before launch.
 export const TAGLINE = "Make Windows lighter for gaming.";
-export const PRICE = 12;
+export const PRICE = 14.99;
 // From the app's code (tweaksData in app.js): 82 tweaks offered. 65 can be switched back;
 // 17 are one-time cleanups that can't, because deleted files don't come back.
 export const TWEAK_COUNT = 82;

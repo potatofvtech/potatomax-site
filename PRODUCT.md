@@ -22,12 +22,12 @@ Three things, together, set PotatoMax apart from free tweak scripts and other tw
 
 - **Performance focus:** the tweaks are about making the PC faster and lighter for gaming.
 - **Plain-language tweaks:** each tweak says what it does in normal words, without jargon.
-- **Pay once, no subscription:** $12 once, with lifetime updates.
+- **Pay once, no subscription:** $14.99 once, with lifetime updates.
 
 ## Capabilities and Constraints
 
 - 82 tweaks (from the app code). 65 can be switched back; 17 one-time cleanups delete files and cannot be undone.
-- Price: $12, paid once. One purchase covers 2 PCs. Lifetime updates included. Full refund within 7 days.
+- Price: $14.99, paid once. One purchase covers 2 PCs. Lifetime updates included. Full refund within 7 days.
 - Windows only.
 - Open: the store or checkout link (`STORE_URL` in `src/content.ts`) is not set yet; buy buttons fall back to emailing support until it is.
 - Open: the real support address. `support@example.com` is a placeholder.
