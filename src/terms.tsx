@@ -34,8 +34,8 @@ function Terms() {
 
       <Section title="What the app changes">
         <p>
-          PotatoMax changes Windows settings, but only the tweaks you choose. Every tweak can be undone from inside
-          the app.
+          PotatoMax changes Windows settings, but only the tweaks you choose. Settings can be switched back from
+          inside the app. Cleanup tweaks delete files, such as temporary files and caches, and cannot be undone.
         </p>
       </Section>
 

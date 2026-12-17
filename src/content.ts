@@ -10,7 +10,10 @@ export const SUPPORT_EMAIL = "support@example.com";
 // Draft headline: confirm before launch.
 export const TAGLINE = "Make Windows lighter for gaming.";
 export const PRICE = 12;
-export const TWEAK_COUNT = 93;
+// From the app's code (tweaksData in app.js): 82 tweaks offered. 65 can be switched back;
+// 17 are one-time cleanups that can't, because deleted files don't come back.
+export const TWEAK_COUNT = 82;
+export const ONE_TIME_COUNT = 17;
 export const PCS = 2;
 export const REFUND_DAYS = 7;
 
@@ -20,58 +23,69 @@ export const BUY_HREF = HAS_STORE
   : `mailto:${SUPPORT_EMAIL}?subject=${encodeURIComponent("Buying PotatoMax")}`;
 
 // Sample tweaks for the undo demo on the home page.
-// TODO: check each name and description matches a real tweak in the app, word for word.
+// Names and descriptions are copied from the app (tweaksData in app.js); keep them word for word.
+// Long descriptions are cut to their first sentence.
 export const SAMPLE_TWEAKS = [
-  { id: "bg", name: "Stop apps running in the background", desc: "Apps you aren't using stay closed until you open them." },
-  { id: "startup", name: "Stop apps opening when Windows starts", desc: "Only the apps you pick start when you sign in." },
-  { id: "dvr", name: "Turn off background game recording", desc: "Game Bar stops recording your gameplay all the time." },
-  { id: "notif", name: "Hide notifications while you play", desc: "Pop-ups wait until you leave the game." },
-  { id: "sticky", name: "Turn off the Sticky Keys prompt", desc: "Pressing Shift five times no longer opens a box mid-match." },
+  { id: "startup", name: "Trim your startup list", desc: "Stops the usual suspects (OneDrive, Teams, Spotify) launching themselves when Windows starts." },
+  { id: "gamemode", name: "Turn on Game Mode", desc: "Windows holds back background work while a game is running." },
+  { id: "gamebar", name: "Turn off Game Bar and background recording", desc: "Stops the overlay and the always-on capture. You lose Win+G clips." },
+  { id: "mouse", name: "Turn off mouse acceleration", desc: "The pointer moves the same distance no matter how fast you flick." },
+  { id: "anim", name: "Turn off the animations", desc: "Menus and windows snap open instead of fading." },
 ] as const;
 
-// The kinds of things PotatoMax changes, shown under "What it changes" on the home page.
-// DRAFT: written from the five sample tweaks. Check every group and example matches the app.
+// The app's five groups, with their tweak counts and real tweak names (tweaksData in app.js).
+// If tweaks are added to or removed from the app, update these counts: they must add up to TWEAK_COUNT.
 export const CATEGORIES = [
   {
-    title: "Background apps",
-    desc: "Fewer programs running while you play, so your game gets more of the PC.",
-    examples: ["Stop apps running in the background", "Stop apps opening when Windows starts"],
+    title: "Performance",
+    count: 21,
+    desc: "Less running behind your game, so it gets more of the PC.",
+    examples: ["Trim your startup list", "Stop apps pre-launching", "Switch to the High Performance power plan"],
   },
   {
-    title: "Game settings",
-    desc: "Windows features that can get in the way of a game.",
-    examples: ["Turn off background game recording", "Turn on Game Mode"],
+    title: "Gaming",
+    count: 17,
+    desc: "Windows settings that change how games run and feel.",
+    examples: ["Turn on Game Mode", "Turn off Game Bar and background recording", "Turn off mouse acceleration"],
   },
   {
-    title: "Interruptions",
-    desc: "Pop-ups and prompts that break your focus mid-match.",
-    examples: ["Hide notifications while you play", "Turn off the Sticky Keys prompt"],
+    title: "Privacy",
+    count: 19,
+    desc: "Less data sent to Microsoft, and fewer services running to send it.",
+    examples: ["Turn off your advertising ID", "Stop the feedback prompts", "Take Bing out of the Start menu"],
   },
   {
-    title: "Visual effects",
-    desc: "Animations and see-through effects that cost speed on older PCs.",
-    examples: ["Turn off window animations", "Turn off transparency"],
+    title: "Network",
+    count: 8,
+    desc: "DNS and network settings.",
+    examples: ["Encrypt your DNS lookups", "Stop joining open hotspots automatically"],
+  },
+  {
+    title: "Cleanup",
+    count: 17,
+    desc: "Clear out temporary files and caches to free disk space. Most are one-time, so they can't be undone.",
+    examples: ["Clear temporary files", "Clear the shader cache", "Empty the Recycle Bin"],
   },
 ] as const;
 
-// "Is it safe?" questions. DRAFT: every answer must be true for the real app.
-// Anything in [brackets] is a fact only you know: replace it before launch.
+// "Is it safe?" questions. Every answer must stay true for the real app.
+// Checked against the app's code (scanner.js, app.js) and confirmed by the owner, Dec 2026.
 export const FAQ = [
   {
     q: "What does PotatoMax change on my PC?",
-    a: "Only Windows settings, like which apps run in the background, what opens at startup, notifications, and visual effects. It doesn't touch your games, your files, or your drivers.",
+    a: "Windows settings: what runs in the background and at startup, plus gaming, privacy and network settings. The Cleanup tweaks delete temporary files and caches, and one empties the Recycle Bin, but only when you run them. PotatoMax doesn't install, update or remove drivers, and it never edits your games.",
   },
   {
     q: "How do I undo a tweak?",
-    a: "Switch it off in PotatoMax and that setting goes back to how it was before. You can undo one tweak or all of them, any time.",
+    a: `Switch it off and that setting goes back to how it was. Undo all puts back everything at once. The ${ONE_TIME_COUNT} one-time cleanups are the exception: deleted files can't come back, so they have a Run button instead of a switch.`,
   },
   {
     q: "Will it get me banned by anti-cheat?",
-    a: "[Confirm before launch.] PotatoMax changes Windows settings and never opens, edits, or runs inside a game, so anti-cheat has nothing of ours to look at.",
+    a: "PotatoMax changes Windows settings and never opens, edits, or runs inside a game, so anti-cheat has nothing of ours to look at.",
   },
   {
     q: "Which versions of Windows does it work on?",
-    a: "[Windows 10 and Windows 11, 64-bit.] It doesn't run on Mac or Linux.",
+    a: "Windows 10 and Windows 11, 64-bit. It doesn't run on Mac or Linux.",
   },
   {
     q: "What if it isn't for me?",

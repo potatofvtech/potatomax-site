@@ -2,7 +2,7 @@ import { toast } from "sonner";
 import { Button } from "@/components/ui/button";
 import { BuyButton, BuyNote, Footer, Header, SkipLink, Toaster } from "@/components/chrome";
 import { TweakDemo } from "@/components/TweakDemo";
-import { CATEGORIES, FAQ, PCS, PRICE, REFUND_DAYS, SUPPORT_EMAIL, TAGLINE, TWEAK_COUNT } from "@/content";
+import { CATEGORIES, FAQ, ONE_TIME_COUNT, PCS, PRICE, REFUND_DAYS, SUPPORT_EMAIL, TAGLINE, TWEAK_COUNT } from "@/content";
 
 export default function App() {
   return (
@@ -29,7 +29,7 @@ function Hero() {
         <h1 className="type-hero">{TAGLINE}</h1>
         <p className="type-lead mt-6 max-w-md">
           PotatoMax is a Windows app with {TWEAK_COUNT} tweaks that cut what runs behind your games. Each one says
-          what it does in plain words. Turn on the ones you want, and undo any of them later.
+          what it does in plain words. Turn on the ones you want, and switch any of them back later.
         </p>
         <div className="mt-8 flex flex-wrap items-center gap-x-5 gap-y-3">
           <BuyButton />
@@ -50,17 +50,21 @@ function Changes() {
       <div className="mx-auto w-full max-w-6xl px-5 py-16 sm:px-8 md:py-24">
         <div className="max-w-2xl">
           <h2 id="changes-h" className="type-section">
-            {TWEAK_COUNT} tweaks. Every one can be undone.
+            {TWEAK_COUNT} tweaks, each in plain words.
           </h2>
           <p className="type-lead mt-4">
-            Each tweak changes one Windows setting and says what it does in plain words. Turn on the ones you want.
-            If you don't like one, switch it off and that setting goes back to how it was.
+            Each tweak says what it does and what you give up. Don't like one? Switch it off and that setting goes
+            back to how it was. The only exceptions are the {ONE_TIME_COUNT} one-time cleanups, because deleted files
+            can't come back.
           </p>
         </div>
         <ul className="mt-12 grid gap-px overflow-hidden rounded-xl border bg-border sm:grid-cols-2">
           {CATEGORIES.map((c) => (
-            <li key={c.title} className="bg-card p-6 sm:p-7">
-              <h3 className="text-lg font-semibold">{c.title}</h3>
+            <li key={c.title} className="bg-card p-6 sm:p-7 sm:last:odd:col-span-2">
+              <h3 className="flex items-baseline justify-between gap-3 text-lg font-semibold">
+                {c.title}
+                <span className="text-sm font-normal tabular-nums text-muted-foreground">{c.count} tweaks</span>
+              </h3>
               <p className="mt-1 text-muted-foreground">{c.desc}</p>
               <ul className="mt-4 space-y-1.5 text-sm">
                 {c.examples.map((e) => (

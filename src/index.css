@@ -7,7 +7,7 @@
    settings tool, and a plain, dark system-tool look says "utility" before any copy
    is read. It was picked over warm and neutral previews.
    Warm near-black (not pure #000) keeps reading comfortable; one amber accent marks
-   what you act on (buy, switches, the 93). One family, IBM Plex Sans, built for
+   what you act on (buy, switches). One family, IBM Plex Sans, built for
    technical UI. Tweak names stay in the sans because they are plain words, not code. */
 :root {
   --background: #121110;

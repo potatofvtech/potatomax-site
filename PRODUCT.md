@@ -14,7 +14,7 @@ Gamers running Windows who want a faster, lighter, less noisy PC for playing gam
 
 ## Product Purpose
 
-PotatoMax is a Windows app with 93 tweaks. The user turns on the ones they want, and can undo any of them. The site exists to explain that and to send buyers to the store; success is a visitor buying, or emailing support with a question.
+PotatoMax is a Windows app with 82 tweaks. The user turns on the ones they want, and can undo any of them. The site exists to explain that and to send buyers to the store; success is a visitor buying, or emailing support with a question.
 
 ## Positioning
 
@@ -26,14 +26,13 @@ Three things, together, set PotatoMax apart from free tweak scripts and other tw
 
 ## Capabilities and Constraints
 
-- 93 tweaks. Every one can be undone from inside the app.
+- 82 tweaks (from the app code). 65 can be switched back; 17 one-time cleanups delete files and cannot be undone.
 - Price: $12, paid once. One purchase covers 2 PCs. Lifetime updates included. Full refund within 7 days.
 - Windows only.
 - Open: the store or checkout link (`STORE_URL` in `src/content.ts`) is not set yet; buy buttons fall back to emailing support until it is.
 - Open: the real support address. `support@example.com` is a placeholder.
 - Open: the seller's legal name, store/payment provider, governing law, and what the app sends over the internet. The privacy and terms pages carry these as bracketed blanks.
 - Open: the tagline "Make Windows lighter for gaming." is a draft.
-- Open: the tweak categories, examples and FAQ answers in `src/content.ts` are drafts; [bracketed] FAQ facts (anti-cheat, Windows versions) must be confirmed.
 
 ## Brand Commitments
 
