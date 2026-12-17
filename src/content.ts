@@ -1,8 +1,8 @@
 // Everything you are likely to change lives in this file.
 
-// TODO: paste your store's checkout or download link here.
+// Lemon Squeezy checkout (same link as the app's own store page).
 // While it is empty, the buy buttons open an email to support instead, so no button is ever dead.
-export const STORE_URL = "";
+export const STORE_URL = "https://potatofv.lemonsqueezy.com/checkout/buy/994a1842-724f-4d59-96fb-4af09f6c56c4";
 
 // TODO: replace with your real support address.
 export const SUPPORT_EMAIL = "support@example.com";
