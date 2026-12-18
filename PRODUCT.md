@@ -30,7 +30,7 @@ Three things, together, set PotatoMax apart from free tweak scripts and other tw
 - Price: $14.99, paid once. One purchase covers 2 PCs. Lifetime updates included. Full refund within 7 days.
 - Windows only.
 - Store: Polar checkout link, set as `STORE_URL` in `src/content.ts`. (Lemon Squeezy shuts down 31 March 2027; not used.)
-- Open: the real support address. `support@example.com` is a placeholder.
+- Support email: potatofv.support@gmail.com (`SUPPORT_EMAIL` in `src/content.ts`).
 - Open: the seller's legal name, store/payment provider, governing law, and what the app sends over the internet. The privacy and terms pages carry these as bracketed blanks.
 - Open: the tagline "Make Windows lighter for gaming." is a draft.
 

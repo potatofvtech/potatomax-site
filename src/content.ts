@@ -4,8 +4,8 @@
 // While it is empty, the buy buttons open an email to support instead, so no button is ever dead.
 export const STORE_URL = "https://buy.polar.sh/polar_cl_5Q9zXZdZHYNTtHCjN5vvHJ9srNzCxbyxdZb0026EE9n";
 
-// TODO: replace with your real support address.
-export const SUPPORT_EMAIL = "support@example.com";
+// Support inbox (also set in Polar).
+export const SUPPORT_EMAIL = "potatofv.support@gmail.com";
 
 // Draft headline: confirm before launch.
 export const TAGLINE = "Make Windows lighter for gaming.";
