@@ -28,9 +28,10 @@ function Privacy() {
 
       <Section title="When you buy">
         <p>
-          Payments are handled by <Fill>store or payment provider</Fill>. We never see your card details. From the
-          store we receive <Fill>what the store shares with you, such as your email and order number</Fill>, which
-          we use to send your license and handle refunds.
+          Payments are handled by <a href="https://polar.sh">Polar</a>, which sells PotatoMax on our behalf. We never
+          see your card details. From Polar we receive your name, email address, country and order details, which we
+          use to send your license key, answer support questions and handle refunds. See{" "}
+          <a href="https://polar.sh/legal/privacy">Polar's privacy policy</a>.
         </p>
       </Section>
 

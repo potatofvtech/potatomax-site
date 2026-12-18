@@ -1,8 +1,8 @@
 // Everything you are likely to change lives in this file.
 
-// Lemon Squeezy checkout (same link as the app's own store page).
+// Polar checkout link (Polar dashboard > Checkout Links, label "Website").
 // While it is empty, the buy buttons open an email to support instead, so no button is ever dead.
-export const STORE_URL = "https://potatofv.lemonsqueezy.com/checkout/buy/994a1842-724f-4d59-96fb-4af09f6c56c4";
+export const STORE_URL = "https://buy.polar.sh/polar_cl_5Q9zXZdZHYNTtHCjN5vvHJ9srNzCxbyxdZb0026EE9n";
 
 // TODO: replace with your real support address.
 export const SUPPORT_EMAIL = "support@example.com";
