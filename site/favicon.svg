@@ -1,1 +1,10 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 40 40" aria-hidden="true" class="mark" fill="#161616"><style>@media(prefers-color-scheme:dark){svg{fill:#fff}}</style><path d="M17.5 6C8 7 2 13 2 21c0 7 4 12 12 13l2-11H9.4zM26 6l-3 10.5h7L19.7 34C30 33 38 27 38 18c0-6-4-11-12-12Z"/><path d="M21 1h4.4L19 18.8h6.5L14.4 39l4.4-18.1h-6Z"/></svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 256 256" width="256" height="256">
+<defs>
+<mask id="cut" maskUnits="userSpaceOnUse" x="0" y="0" width="256" height="256"><rect width="256" height="256" fill="#fff"/><path d="M136 16H180L150 102H192L102 242L124 140H82Z" fill="none" stroke="#000" stroke-width="25" stroke-linejoin="round"/></mask>
+<filter id="line" x="-10%" y="-10%" width="120%" height="120%"><feMorphology in="SourceAlpha" operator="dilate" radius="15" result="d"/><feFlood flood-color="#111"/><feComposite in2="d" operator="in"/><feMerge><feMergeNode/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+</defs>
+<g filter="url(#line)"><g fill="#fff" transform="translate(128 128) scale(0.86) translate(-131 -129)">
+<path mask="url(#cut)" d="M32 122C32 65 87 44 140 48C200 52 236 90 230 136C224 190 174 215 120 211C58 207 32 170 32 122Z"/>
+<path d="M136 16H180L150 102H192L102 242L124 140H82Z"/>
+</g></g>
+</svg>
