@@ -1,57 +1,74 @@
 <!doctype html>
-<html lang="en">
+<html lang="en" data-type="software" data-radius="soft" data-buttons="arrow" data-motion>
 <head>
 <meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Refund policy · PotatoMax</title>
-<meta name="description" content="All sales of PotatoMax are final. What to check before you buy, and your legal rights.">
-<meta name="theme-color" content="#FEF4E0">
-<link rel="icon" href="logo.svg" type="image/svg+xml">
-<link rel="stylesheet" href="style.css">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Refund policy — PotatoMax · Preview</title>
+<meta name="robots" content="noindex,nofollow">
+<meta name="description" content="How to request a full refund within 7 days of buying PotatoMax.">
+<meta name="site-kind" content="software">
+<meta name="page-type" content="software">
+<meta property="og:title" content="Refund policy — PotatoMax">
+<meta property="og:description" content="How to request a full refund within 7 days of buying PotatoMax.">
+<meta property="og:type" content="website">
+<meta property="og:image" content="https://potatomax.app/share.jpg">
+<meta property="og:image:alt" content="PotatoMax with a sample scan of Windows settings">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#ffffff">
+<link rel="canonical" href="https://potatomax.app/refund.html">
+<link rel="icon" type="image/svg+xml" href="./favicon.svg">
+<link rel="preload" as="font" type="font/woff2" href="./assets/fonts/inter.woff2" crossorigin>
+<script>
+const root=document.documentElement;
+const systemDark=matchMedia('(prefers-color-scheme:dark)');
+function setPageTheme(mode){
+  root.dataset.scheme=mode;
+  root.dataset.theme=mode==='system'?(systemDark.matches?'dark':'light'):mode;
+  document.querySelector('meta[name="theme-color"]').content=root.dataset.theme==='dark'?'#000000':'#ffffff';
+}
+setPageTheme('system');
+root.classList.add('js');
+</script>
+
+<link rel="stylesheet" href="./assets/style.css">
+<noscript><style>
+  .choose,.reel-nav,.reel-caption,.clip:not(.current){display:none!important}
+  .switcher,#dashboard,.utilities,.choices,.apply,.demo-note,.demo-head button,.scan-actions button,[data-view]{display:none!important}
+  .group[hidden]{display:block!important}
+  .panels{gap:32px}.categories{display:block}
+  .demo-row{grid-template-columns:auto 1fr}
+  .swatches button,.spacing button{pointer-events:none}
+  @media(max-width:930px){
+    .nav{position:static}.nav>.wrap{height:auto;display:block;padding-block:12px}
+    .nav__links{display:flex;position:static;padding:0;flex-wrap:wrap;gap:0 20px}
+    .nav__links a{width:auto;min-height:44px;font-size:15px}
+    .hero{padding-top:40px}
+  }
+</style></noscript>
+<script defer src="./assets/site.js"></script>
 </head>
-<body>
-
-<header class="site-header">
-    <div class="wrap">
-        <a class="brand" href="./"><img src="logo.svg" alt="" width="38" height="38">PotatoMax</a>
-        <nav class="site-nav" aria-label="Main">
-            <a class="btn btn-buy small" href="./#pricing">Buy · from $14.99</a>
-        </nav>
-    </div>
-</header>
-
-<main class="legal">
-    <div class="narrow">
-        <h1>Refund policy</h1>
-        <p class="updated">Last updated 21 November 2026</p>
-
-        <p class="summary"><strong>Short version:</strong> all sales are final. PotatoMax is a digital download delivered straight away, so purchases aren't refunded.</p>
-
-        <h2>Check before you buy</h2>
-        <p>PotatoMax needs Windows 10 or 11 (64-bit) and a Windows account that can run apps as administrator. If it doesn't work on your PC, write to <a href="mailto:[EMAIL]"><span class="todo">[EMAIL]</span></a> from the email address you bought with and I'll help.</p>
-
-        <h2>Your legal rights</h2>
-        <p>This policy doesn't take away rights you have under your local consumer law that can't be given up, for example if PotatoMax is faulty or not as described.</p>
-        <p>If you live in the EU or UK, the law gives you 14 days to cancel a purchase of digital content. That right ends once the download starts, if you agreed to that at checkout.</p>
-
-        <h2>If a refund is issued anyway</h2>
-        <p>Payments are handled by Polar, the merchant of record. If a refund is issued (where the law requires it, or after a disputed payment), the licence key is switched off. PotatoMax checks its licence every 7 days and also works offline for a while, so a refunded copy can keep working for up to about a month before it stops.</p>
-        <p>A refund doesn't undo anything on your PC. If you want your settings back the way they were, open PotatoMax and run <strong>Undo all</strong> before you uninstall it. One-time cleanups (temporary files, caches, logs) can't be undone.</p>
-    </div>
-</main>
-
-<footer class="site-footer">
-    <div class="wrap">
-        <span>© 2026 <span class="todo">[YOUR NAME]</span></span>
-        <nav aria-label="Legal">
-            <a href="refund.html" aria-current="page">Refund policy</a>
-            <a href="terms.html">Terms</a>
-            <a href="privacy.html">Privacy</a>
-            <a href="mailto:[EMAIL]">Contact</a>
-        </nav>
-        <p class="tm">PotatoMax is not affiliated with Microsoft. Windows is a trademark of Microsoft Corporation.</p>
-    </div>
-</footer>
-
-</body>
-</html>
+<body class="policy">
+<header class="nav">
+<div class="wrap">
+<a class="skip-link" href="#top">Skip to content</a>
+<a class="brand" href="./index.html#top"><svg viewBox="0 0 40 40" aria-hidden="true" class="mark" fill="currentColor"><path d="M17.5 6C8 7 2 13 2 21c0 7 4 12 12 13l2-11H9.4zM26 6l-3 10.5h7L19.7 34C30 33 38 27 38 18c0-6-4-11-12-12Z"/><path d="M21 1h4.4L19 18.8h6.5L14.4 39l4.4-18.1h-6Z"/></svg>PotatoMax</a>
+<nav class="nav__links" id="links" aria-label="Main"><a href="./index.html#demo">Demo</a><a href="./index.html#pricing">Pricing</a><a href="./index.html#safety">Safety</a><a href="./index.html#explore">Explore</a><a href="./index.html#faq">FAQ</a></nav>
+<div class="utilities">
+<button class="icon-button appearance" aria-label="Website theme" aria-controls="mode-list" aria-expanded="false"><svg class="ic" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M16.7 12a4.7 4.7 0 1 1-9.4 0 4.7 4.7 0 0 1 9.4 0ZM12 1v3m0 16v3M1 12h3m16 0h3M4 4l2.2 2.2M17.8 17.8 20 20M4 20l2.2-2.2M17.8 6.2 20 4"/></svg><svg class="ic" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20.5 14.5A9 9 0 0 1 9.5 3.4a9.1 9.1 0 1 0 11 11.1Z"/></svg></button>
+<div id="mode-list" hidden role="group" aria-label="Website theme"><button data-mode="system" aria-pressed="true"><svg class="ic" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M2 4h20v13H2zM12 17v4m-4 0h8"/></svg>System<svg class="ic" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m4 12 5 5L20 6"/></svg></button><button data-mode="light" aria-pressed="false"><svg class="ic" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M16.7 12a4.7 4.7 0 1 1-9.4 0 4.7 4.7 0 0 1 9.4 0ZM12 1v3m0 16v3M1 12h3m16 0h3M4 4l2.2 2.2M17.8 17.8 20 20M4 20l2.2-2.2M17.8 6.2 20 4"/></svg>Light<svg class="ic" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m4 12 5 5L20 6"/></svg></button><button data-mode="dark" aria-pressed="false"><svg class="ic" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M20.5 14.5A9 9 0 0 1 9.5 3.4a9.1 9.1 0 1 0 11 11.1Z"/></svg>Dark<svg class="ic" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m4 12 5 5L20 6"/></svg></button></div>
+<button class="icon-button nav__toggle" aria-label="Navigation" aria-controls="links" aria-expanded="false"><svg class="ic" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 8h18M3 16h18"/></svg><svg class="ic" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 5l14 14M5 19 19 5"/></svg></button></div>
+</div></header>
+<main id="top"><article>
+<a class="text-link" href="./index.html"><svg class="ic" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m16 5-7 7 7 7"/></svg>Back to PotatoMax</a>
+<h1>Refund policy</h1>
+<p>Effective 19 December 2026</p>
+<p>PotatoFV<br>Virginia, United States<br>Purchases are sold and processed by Polar Software Inc., our merchant of record.</p>
+<h2>Full refund within 7 days</h2><p>You can request a full refund within 7 days of purchasing PotatoMax.</p><h2>Request a refund</h2><p>Email <a href="mailto:potatofv.support@gmail.com">potatofv.support@gmail.com</a> within that period. Please include the email address you used at checkout and your order number so we can find your purchase.</p><h2>Payment</h2><p>Polar sells PotatoMax on our behalf and handles payment.</p>
+</article></main>
+<footer><div class="wrap"><div class="directory">
+  <a class="brand" href="#top"><svg viewBox="0 0 40 40" aria-hidden="true" class="mark" fill="currentColor"><path d="M17.5 6C8 7 2 13 2 21c0 7 4 12 12 13l2-11H9.4zM26 6l-3 10.5h7L19.7 34C30 33 38 27 38 18c0-6-4-11-12-12Z"/><path d="M21 1h4.4L19 18.8h6.5L14.4 39l4.4-18.1h-6Z"/></svg>PotatoMax</a>
+  <a href="mailto:potatofv.support@gmail.com">potatofv.support@gmail.com</a>
+  <nav aria-label="Legal"><a href="./privacy.html">Privacy</a><a href="./terms.html">Terms</a><a href="./refund.html">Refund policy</a></nav>
+  <span>© 2026 PotatoMax</span>
+  </div></div></footer>
+</body></html>
