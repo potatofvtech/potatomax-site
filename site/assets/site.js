@@ -571,3 +571,14 @@ function setupViewer(){
   };
 }
 
+
+// Point the download link at the newest installer. If GitHub doesn't answer, it stays on the releases page.
+for(const link of $$('[data-download]')){
+  fetch('https://api.github.com/repos/potatofvtech/potatomax-releases/releases/latest',{headers:{Accept:'application/vnd.github+json'}})
+    .then(r=>r.ok?r.json():null)
+    .then(release=>{
+      const exe=release&&release.assets.find(a=>/\.exe$/i.test(a.name));
+      if(exe)link.href=exe.browser_download_url;
+    })
+    .catch(()=>{});
+}

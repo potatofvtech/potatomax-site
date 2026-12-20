@@ -835,3 +835,7 @@ html:has(.buy-dock.visible){scroll-padding-bottom:90px}
  .reel-caption{margin-top:6px}
 }
 @media(max-width:760px){.reel{cursor:grab}}
+
+.download-line{margin-top:14px;font-size:15px}
+.download-line a{display:inline-flex;align-items:center;gap:8px;font-weight:580;text-decoration:underline;text-underline-offset:4px}
+.download-line svg{width:17px;height:17px}
