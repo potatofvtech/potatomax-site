@@ -1,0 +1,368 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>PotatoMax: a tune-up for slow Windows PCs</title>
+<meta name="description" content="Scan your Windows PC, pick what you want changed, and undo any of it later. 93 plain-language tweaks for Windows 10 and 11. One purchase, from $14.99.">
+<meta property="og:title" content="PotatoMax: a tune-up for slow Windows PCs">
+<meta property="og:description" content="Scan first, change only what you pick, undo any of it later. For Windows 10 and 11.">
+<meta property="og:type" content="website">
+<meta name="theme-color" content="#FEF4E0">
+<link rel="icon" href="logo.svg" type="image/svg+xml">
+<link rel="preload" href="inter.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="site-header">
+    <div class="wrap">
+        <a class="brand" href="./"><img src="logo.svg" alt="" width="38" height="38">PotatoMax</a>
+        <nav class="site-nav" aria-label="Main">
+            <a class="hide-sm" href="#tweaks">What it changes</a>
+            <a class="hide-sm" href="#faq">Questions</a>
+            <a class="btn btn-buy small" href="#pricing">Buy · from $14.99</a>
+        </nav>
+    </div>
+</header>
+
+<main>
+    <div class="hero">
+        <div class="wrap">
+            <div class="hero-copy">
+                <h1>A tune-up for slow Windows PCs.</h1>
+                <p class="lede">Scan your PC, pick what you want changed, and undo any of it later. For Windows 10 and 11.</p>
+                <div class="hero-actions">
+                    <a class="btn btn-buy" href="#pricing">Get PotatoMax · from $14.99</a>
+                    <a class="btn btn-ghost" href="#how">How it works</a>
+                </div>
+                <ul class="hero-facts">
+                    <li>One purchase, 2 PCs</li>
+                    <li>Lifetime updates</li>
+                    <li>No subscription</li>
+                </ul>
+            </div>
+
+            <div class="tweak-card" role="img" aria-label="Example: four tweaks PotatoMax might suggest, each with a plain explanation and an on/off switch, and an Undo all button.">
+                <div class="tweak-card-head">
+                    <strong>Suggested for this PC</strong>
+                    <span>4 of 93 shown</span>
+                </div>
+                <div class="tweak-row">
+                    <span class="t">Trim your startup list</span>
+                    <span class="switch on"></span>
+                    <span class="d">Removes the usual suspects from launching themselves at boot. You can still open them normally.</span>
+                </div>
+                <div class="tweak-row">
+                    <span class="t">Turn off your advertising ID</span>
+                    <span class="switch on"></span>
+                    <span class="d">Apps use it to follow you between apps. Nothing breaks when it is off.</span>
+                </div>
+                <div class="tweak-row">
+                    <span class="t">Turn off hibernation <span class="risk risk-moderate">moderate</span></span>
+                    <span class="switch"></span>
+                    <span class="d">Frees disk space equal to your RAM. You lose hibernate and fast startup.</span>
+                </div>
+                <div class="tweak-row">
+                    <span class="t">Turn on Game Mode</span>
+                    <span class="switch on"></span>
+                    <span class="d">Windows holds back background work while a game is running.</span>
+                </div>
+                <div class="tweak-card-foot">
+                    <span>Restore point made before any change</span>
+                    <span class="undo">Undo all</span>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <section id="how" class="alt">
+        <div class="wrap">
+            <div class="section-head">
+                <h2>It asks before it touches anything.</h2>
+                <p>Every change is one you could make yourself in Settings or the registry. PotatoMax finds them, explains them, and keeps a way back.</p>
+            </div>
+            <ol class="steps">
+                <li>
+                    <h3>Scans first, changes nothing</h3>
+                    <p>It reads your Windows settings and lists what it would change and why, in plain words.</p>
+                </li>
+                <li>
+                    <h3>You choose</h3>
+                    <p>Apply one tweak at a time, or the recommended safe set in one click. Anything risky is marked <em>advanced</em> and asks twice.</p>
+                </li>
+                <li>
+                    <h3>Always a way back</h3>
+                    <p>It makes a restore point first and remembers the exact value of every setting it changes. <strong>Undo all</strong> puts back only what PotatoMax changed.</p>
+                </li>
+            </ol>
+        </div>
+    </section>
+
+    <section id="tweaks">
+        <div class="wrap">
+            <div class="section-head">
+                <h2>93 tweaks, every one explained.</h2>
+                <p>Here's the full list, written the way the app writes it. Open a category to see what each one does and what it costs you.</p>
+            </div>
+            <div class="cats">
+                <details class="cat">
+                    <summary><h3>Performance<span class="blurb">Startup, background services, power and memory</span></h3><span class="count">24</span><svg class="chev" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 8l5 5 5-5"/></svg></summary>
+                    <ul>
+                        <li><strong>Stop the search indexer</strong><span>It re-reads your files in the background all day. Search still works, it just looks things up when you ask.</span></li>
+                        <li><strong>Turn off SysMain</strong><span>Windows guesses which apps you will open and preloads them. Helpful on a hard drive, much less useful on an SSD.</span></li>
+                        <li><strong>Trim your startup list</strong><span>Removes the usual suspects — OneDrive, Teams, Spotify — from launching themselves at boot. You can still open them normally.</span></li>
+                        <li><strong>Turn off hibernation</strong> <span class="risk risk-moderate">moderate</span><span>Frees disk space equal to your RAM. You lose hibernate and fast startup; sleep and shutdown still work.</span></li>
+                        <li><strong>Give foreground apps more CPU</strong><span>The window you are actually using gets a longer turn on the processor. Background work finishes a little slower.</span></li>
+                        <li><strong>Turn off the animations</strong><span>Menus and windows snap open instead of fading. Saves a little GPU on older machines.</span></li>
+                        <li><strong>Switch to the High Performance power plan</strong> <span class="risk risk-moderate">moderate</span><span>Keeps clock speeds up instead of ramping them. Uses more power, which matters on a laptop.</span></li>
+                        <li><strong>Stop Store apps running in the background</strong><span>They stop fetching data while closed. Live tiles and some notifications go quiet with them.</span></li>
+                        <li><strong>Quiet the tips and suggestions</strong><span>Windows keeps offering advice you did not ask for, and wakes up services to do it.</span></li>
+                        <li><strong>Stop sharing update files with other PCs</strong><span>Windows uploads update files to other PCs over your connection. Your own updates still download normally.</span></li>
+                        <li><strong>Turn off Prefetch</strong> <span class="risk risk-moderate">moderate</span><span>Preloading app data helps a hard drive and matters much less on an SSD. Cold starts may be a touch slower.</span></li>
+                        <li><strong>Skip last-access timestamps</strong> <span class="risk risk-moderate">moderate</span><span>Windows stops writing a timestamp every time a file is read. A few backup tools rely on those.</span></li>
+                        <li><strong>Stop the print spooler</strong><span>Only worth doing if nothing here prints. Turning it off means no printing at all until you turn it back on.</span></li>
+                        <li><strong>Favour the window you are using</strong> <span class="risk risk-moderate">moderate</span><span>Changes how long each program holds the processor before Windows switches. Background tasks get less.</span></li>
+                        <li><strong>Stop automatic maintenance</strong><span>Windows runs housekeeping on its own schedule, often mid-task. You will want to defragment and update by hand now and then.</span></li>
+                        <li><strong>Limit Runtime Broker's permissions</strong> <span class="risk risk-advanced">advanced</span><span>Stops the service that handles Store apps' background permissions. Some Store apps will misbehave. I will ask again before applying.</span></li>
+                        <li><strong>Fix the pagefile size</strong> <span class="risk risk-moderate">moderate</span><span>Windows stops growing and shrinking it as memory use changes. Fixed at one and a half times your RAM, which reserves that much disk space.</span></li>
+                        <li><strong>Stop the diagnostics service</strong><span>DiagTrack collects usage data and runs constantly. Nothing you use day to day depends on it.</span></li>
+                        <li><strong>Stop background transfers</strong> <span class="risk risk-moderate">moderate</span><span>BITS quietly downloads in the background when the connection is idle. Windows Update will take longer to fetch things.</span></li>
+                        <li><strong>Turn off the maps service</strong><span>Only useful if you download offline maps. The Maps app still works online.</span></li>
+                        <li><strong>Give games and media more CPU time</strong> <span class="risk risk-moderate">moderate</span><span>While games and media play, Windows holds back some CPU time for background tasks. This hands it over; background services get slightly less.</span></li>
+                        <li><strong>Stop error reporting</strong><span>No more crash dumps collected and sent. You lose the local record of what crashed too.</span></li>
+                        <li><strong>Stop apps pre-launching</strong><span>Windows opens Edge and Settings before you ask, holding memory in reserve. They open on demand instead.</span></li>
+                        <li><strong>Stop throttling background apps</strong> <span class="risk risk-moderate">moderate</span><span>Windows slows apps you are not looking at to save power. Costs battery life on a laptop.</span></li>
+                    </ul>
+                </details>
+                <details class="cat">
+                    <summary><h3>Privacy<span class="blurb">Telemetry, ad tracking, and what Windows keeps about you</span></h3><span class="count">22</span><svg class="chev" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 8l5 5 5-5"/></svg></summary>
+                    <ul>
+                        <li><strong>Send basic diagnostics instead of everything</strong><span>Windows reports how you use it back to Microsoft. This cuts it to the minimum Windows will accept.</span></li>
+                        <li><strong>Turn off your advertising ID</strong><span>Apps use it to follow you between apps. Nothing breaks when it is off.</span></li>
+                        <li><strong>Stop recording activity history</strong><span>Windows keeps a list of what you opened and when, and syncs it. Timeline stops working.</span></li>
+                        <li><strong>Turn off Cortana</strong> <span class="risk risk-moderate">moderate</span><span>Stops the assistant and its background processes. Voice commands go with it.</span></li>
+                        <li><strong>Block telemetry domains in the hosts file</strong> <span class="risk risk-advanced">advanced</span><span>Strong, and it edits a system file other software also writes to. I will ask again before applying.</span></li>
+                        <li><strong>Turn off location</strong><span>Windows and apps stop reading where you are. Maps and weather will ask you for a location instead.</span></li>
+                        <li><strong>Stop the feedback prompts</strong><span>No more surveys asking how you feel about Windows.</span></li>
+                        <li><strong>Stop saving clipboard history</strong><span>Windows keeps what you copied and can sync it between devices. Win+V stops working.</span></li>
+                        <li><strong>Block app access to the camera</strong><span>Apps have to be allowed one at a time instead of by default.</span></li>
+                        <li><strong>Block app access to the microphone</strong><span>Same idea as the camera — nothing listens unless you say so.</span></li>
+                        <li><strong>Stop the Task View timeline</strong><span>Windows stops keeping a scrollable history of what you were working on.</span></li>
+                        <li><strong>Stop Wi-Fi password sharing</strong><span>Windows shares saved networks with contacts and joins suggested hotspots. Both stop.</span></li>
+                        <li><strong>Keep Start menu searches local</strong><span>Typing in Start stops reaching out to Bing. Local results still appear instantly.</span></li>
+                        <li><strong>Stop tracking which apps you open</strong><span>Used to reorder your Start menu. Your most-used list stops updating.</span></li>
+                        <li><strong>Turn off SmartScreen</strong> <span class="risk risk-advanced">advanced</span><span>This removes a real layer of protection against malicious downloads. I would leave it on unless you know why you want it off.</span></li>
+                        <li><strong>Stop learning from your typing</strong><span>Windows builds a personal dictionary from what you write. Autocorrect gets slightly less accurate.</span></li>
+                        <li><strong>Turn off tailored experiences</strong><span>Microsoft stops using your diagnostic data to suggest things to you.</span></li>
+                        <li><strong>Stop storing diagnostic data locally</strong><span>The Diagnostic Data Viewer has nothing left to show, which is the point.</span></li>
+                        <li><strong>Stop sending files to Microsoft</strong> <span class="risk risk-advanced">advanced</span><span>Defender uploads suspicious files for analysis. Without that, it is slower to recognise brand-new threats.</span></li>
+                        <li><strong>Take Bing out of the Start menu</strong><span>No more web results mixed in with your apps.</span></li>
+                        <li><strong>Stop syncing phone messages</strong><span>Windows stops pulling SMS from a linked phone.</span></li>
+                        <li><strong>Hide your language list from websites</strong><span>One less detail sites can use to fingerprint your browser.</span></li>
+                    </ul>
+                </details>
+                <details class="cat">
+                    <summary><h3>Gaming<span class="blurb">Input lag, GPU scheduling, timers and overlays</span></h3><span class="count">19</span><svg class="chev" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 8l5 5 5-5"/></svg></summary>
+                    <ul>
+                        <li><strong>Turn on Game Mode</strong><span>Windows holds back background work while a game is running.</span></li>
+                        <li><strong>Let the GPU schedule its own memory</strong> <span class="risk risk-moderate">moderate</span><span>Can shave a little latency. Needs a reboot, and a few older drivers dislike it.</span></li>
+                        <li><strong>Turn off fullscreen optimisations</strong><span>Windows runs fullscreen games in a borderless window. Turning that off can lower input lag in some older games.</span></li>
+                        <li><strong>Send small packets immediately</strong> <span class="risk risk-moderate">moderate</span><span>Stops Windows batching small TCP packets. Helps games that use TCP; most modern games use UDP and will not notice. Uses slightly more bandwidth.</span></li>
+                        <li><strong>Turn off Game Bar and background recording</strong><span>Stops the overlay and the always-on capture. You lose Win+G clips.</span></li>
+                        <li><strong>Turn off mouse acceleration</strong><span>The pointer moves the same distance no matter how fast you flick.</span></li>
+                        <li><strong>Stop forcing V-Sync</strong> <span class="risk risk-moderate">moderate</span><span>Lower input lag, at the cost of tearing when frame rate and refresh rate disagree.</span></li>
+                        <li><strong>Stop Focus Assist hiding things</strong><span>Notifications stop being silently swallowed while you play.</span></li>
+                        <li><strong>Ask for the high-performance GPU</strong> <span class="risk risk-moderate">moderate</span><span>Apps default to the discrete card instead of the integrated one. Uses more power.</span></li>
+                        <li><strong>Keep all CPU cores awake</strong> <span class="risk risk-moderate">moderate</span><span>No waiting for a parked core to spin up mid-frame. Costs idle power.</span></li>
+                        <li><strong>Stop throttling game traffic</strong><span>While games and media play, Windows slows its handling of other network traffic and holds back CPU time for background work. This removes both limits.</span></li>
+                        <li><strong>Use raw 1:1 mouse input</strong><span>Removes the acceleration curve entirely, which is what aim training assumes.</span></li>
+                        <li><strong>Use the platform timer</strong> <span class="risk risk-moderate">moderate</span><span>Switches Windows to the motherboard timer instead of the CPU's. Some players report steadier frame pacing; others notice nothing. Needs a reboot.</span></li>
+                        <li><strong>Stop crash dialogs stealing focus</strong><span>A crash no longer yanks you out of a fullscreen game.</span></li>
+                        <li><strong>Turn off dynamic tick</strong> <span class="risk risk-advanced">advanced</span><span>Holds the timer interrupt rate steady. Costs battery and needs a reboot. I will ask again before applying.</span></li>
+                        <li><strong>Stop the timer saving power</strong> <span class="risk risk-moderate">moderate</span><span>Keeps timing consistent instead of dropping ticks when the machine is idle.</span></li>
+                        <li><strong>Set the games GPU priority to 8</strong> <span class="risk risk-advanced">advanced</span><span>The highest priority Windows gives games on the GPU. Many PCs already have it; how much it matters depends on the driver.</span></li>
+                        <li><strong>Hold back background downloads</strong><span>Caps what everything else can use while you are playing.</span></li>
+                        <li><strong>Stop the Xbox Live service</strong><span>Only turn this off if you do not play anything that signs into Xbox.</span></li>
+                    </ul>
+                </details>
+                <details class="cat">
+                    <summary><h3>Network<span class="blurb">DNS, legacy protocols and connection tuning</span></h3><span class="count">9</span><svg class="chev" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 8l5 5 5-5"/></svg></summary>
+                    <ul>
+                        <li><strong>Use Cloudflare's DNS</strong> <span class="risk risk-moderate">moderate</span><span>Often faster than your ISP's DNS, and Cloudflare says it deletes lookup logs within 24 hours. Replaces whatever your router hands out.</span></li>
+                        <li><strong>Turn off LLMNR</strong><span>Cuts broadcast chatter, and closes a well-known way to harvest credentials on a shared network.</span></li>
+                        <li><strong>Turn off NetBIOS over TCP/IP</strong> <span class="risk risk-moderate">moderate</span><span>Legacy name resolution almost nothing still needs. Very old file shares may stop appearing.</span></li>
+                        <li><strong>Encrypt your DNS lookups</strong><span>Your ISP and anyone on the same network stop being able to read which sites you visit. Needs Windows 11, or Windows 10 22H2.</span></li>
+                        <li><strong>Turn off Teredo tunnelling</strong> <span class="risk risk-moderate">moderate</span><span>An old IPv6-over-IPv4 tunnel most connections never use. A few peer-to-peer games still rely on it.</span></li>
+                        <li><strong>Stop joining open hotspots automatically</strong><span>Windows connects to networks Microsoft suggests. This stops it.</span></li>
+                        <li><strong>Turn off Remote Assistance</strong><span>Closes an inbound remote-control path you almost certainly do not use.</span></li>
+                        <li><strong>Use Compound TCP</strong> <span class="risk risk-moderate">moderate</span><span>Reaches full speed faster on a fast connection. Little effect on a slow one.</span></li>
+                        <li><strong>Turn off IPv6 entirely</strong> <span class="risk risk-advanced">advanced</span><span>Only if your network and ISP are IPv4-only. Plenty of VPNs and services need IPv6 and will stop working. I will ask again before applying.</span></li>
+                    </ul>
+                </details>
+                <details class="cat">
+                    <summary><h3>Cleanup<span class="blurb">Temporary files, caches and logs (one-time, can't be undone)</span></h3><span class="count">19</span><svg class="chev" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 8l5 5 5-5"/></svg></summary>
+                    <ul>
+                        <li><strong>Clear temporary files</strong><span>Whatever Windows and your apps left behind in the Temp folders. They get rebuilt as needed.</span></li>
+                        <li><strong>Clear the prefetch cache</strong><span>Windows rebuilds it over the next few launches, which are slightly slower.</span></li>
+                        <li><strong>Clear the Windows Update cache</strong><span>Installers for updates you have already applied. You will not be able to roll those updates back afterwards.</span></li>
+                        <li><strong>Clear browser caches</strong><span>Chrome, Edge and Firefox. Sites reload from scratch the first time you visit them again.</span></li>
+                        <li><strong>Empty the Recycle Bin</strong><span>Permanently deletes everything in it, on every drive. There is no way back from this one.</span></li>
+                        <li><strong>Flush the DNS cache</strong><span>Clears stale entries. Can fix a site that loads everywhere except here.</span></li>
+                        <li><strong>Remove old restore points</strong> <span class="risk risk-moderate">moderate</span><span>Keeps only the newest one. These are the rollback for changes I make, so I would think twice.</span></li>
+                        <li><strong>Clear error reports</strong><span>Crash dumps sitting around waiting to be sent. Nothing needs them once they are gone.</span></li>
+                        <li><strong>Clear the thumbnail cache</strong><span>Explorer regenerates thumbnails as you browse, so photo folders feel slow for a minute.</span></li>
+                        <li><strong>Clear the font cache</strong><span>Fixes garbled or missing text in some apps. Rebuilt at the next sign-in.</span></li>
+                        <li><strong>Clean up superseded components</strong> <span class="risk risk-moderate">moderate</span><span>Removes the old versions Windows keeps after an update. Despite the old name, this does not touch the installer folder.</span></li>
+                        <li><strong>Clear the event logs</strong><span>Wipes the record of what Windows has been doing — including anything that would help diagnose a problem later.</span></li>
+                        <li><strong>Clear Delivery Optimization files</strong><span>Update files cached so other PCs can pull them from you.</span></li>
+                        <li><strong>Clear the shader cache</strong><span>Games recompile shaders on the next launch, so the first few minutes may stutter.</span></li>
+                        <li><strong>Remove orphaned user profiles</strong> <span class="risk risk-moderate">moderate</span><span>Profile folders for accounts that no longer exist. I skip anything I cannot positively identify.</span></li>
+                        <li><strong>Reset the Store cache</strong><span>Usually fixes downloads that stall. It opens a Store window while it runs.</span></li>
+                        <li><strong>Delete the hibernation file</strong> <span class="risk risk-moderate">moderate</span><span>Frees disk space equal to your RAM, and turns off fast startup along with hibernate.</span></li>
+                        <li><strong>Compact the component store</strong> <span class="risk risk-advanced">advanced</span><span>The same cleanup plus a reset that permanently blocks uninstalling those updates. Takes about ten minutes. I will ask again before applying.</span></li>
+                        <li><strong>Clear browser GPU and shader caches</strong> <span class="risk risk-moderate">moderate</span><span>Chrome and Edge rebuild them. Pages feel slightly slower the first time.</span></li>
+                    </ul>
+                </details>
+            </div>
+            <p class="cat-note">
+                <span>74 can be switched back off</span>
+                <span>19 one-time cleanups, marked, because deleted files can't come back</span>
+                <span><span class="risk risk-advanced">advanced</span> asks a second time</span>
+            </p>
+        </div>
+    </section>
+
+    <section class="alt">
+        <div class="wrap">
+            <div class="section-head">
+                <h2>What it won't do.</h2>
+            </div>
+            <div class="honest">
+                <div>
+                    <h3>Promise you numbers</h3>
+                    <p>Results depend on your PC. A machine that's already tuned will have little to change. PotatoMax doesn't promise frames per second or boot times.</p>
+                </div>
+                <div>
+                    <h3>Run in the background</h3>
+                    <p>No cloud, no account, no background service. It runs when you open it, and your scan results never leave your PC.</p>
+                </div>
+                <div>
+                    <h3>Guess with AI</h3>
+                    <p>It's a fixed list of checks that read your settings. The same PC gets the same answer every time.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="pricing">
+        <div class="wrap price-wrap">
+            <div class="price-card">
+                <div class="price"><strong>$14.99</strong><span>and up, one-time</span></div>
+                <ul>
+                    <li><svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 10.5l4 4 8-9"/></svg><span><strong>Solo</strong> $14.99 for 1 PC, <strong>Duo</strong> $19.99 for 2 PCs, <strong>Trio</strong> $24.99 for 3 PCs. Every plan has every feature. Move it to another PC any time from Settings.</span></li>
+                    <li><svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 10.5l4 4 8-9"/></svg><span><strong>Lifetime updates</strong>, installed from inside the app.</span></li>
+                    <li><svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 10.5l4 4 8-9"/></svg><span><strong>Pay once</strong>, no subscription. All sales are final, so check what you need first.</span></li>
+                </ul>
+                <div class="plan-buttons">
+                    <a class="btn btn-buy" href="https://buy.polar.sh/polar_cl_5M44PB983ggXMnK3ecaBj0anTP5IwbECzeZM30Fsrmz">Solo · $14.99</a>
+                    <a class="btn btn-buy" href="https://buy.polar.sh/polar_cl_qwIUgZLcCsLk2FjuGBNa5KlhhIboNmqF8x6cj45f11Q">Duo · $19.99</a>
+                    <a class="btn btn-buy" href="https://buy.polar.sh/polar_cl_LCC5DIfL9XsYYJJVharGqWpL41Vq42gu3QeVp0ipq5m">Trio · $24.99</a>
+                </div>
+                <p class="fine">Secure checkout by Polar. Your licence key shows as soon as you pay, and Polar's email links back to it.</p>
+            </div>
+            <div class="needs">
+                <h2>What you need</h2>
+                <dl>
+                    <div><dt>Windows 10 or 11, 64-bit</dt><dd>Some tweaks need a recent build; the app tells you when one doesn't apply.</dd></div>
+                    <div><dt>Administrator rights</dt><dd>It changes system settings, so Windows asks for permission when it opens.</dd></div>
+                    <div><dt>Internet, now and then</dt><dd>To activate, and to check for updates. After that it works offline.</dd></div>
+                </dl>
+            </div>
+        </div>
+    </section>
+
+    <section class="alt" id="windows-warning">
+        <div class="wrap">
+            <div class="section-head">
+                <h2>Windows will warn you the first time.</h2>
+                <p>PotatoMax isn't code-signed (a certificate costs hundreds a year), so Windows doesn't recognise the publisher yet. It fades as more people install it.</p>
+            </div>
+            <div class="warn-steps">
+                <div>
+                    <span class="k">Step 1</span>
+                    <h3>“Windows protected your PC”</h3>
+                    <p>Click <span class="ui">More info</span> under the message.</p>
+                </div>
+                <div>
+                    <span class="k">Step 2</span>
+                    <h3>Run it</h3>
+                    <p>Click <span class="ui">Run anyway</span>. The installer opens as normal.</p>
+                </div>
+                <div>
+                    <span class="k">Step 3</span>
+                    <h3>“Publisher: Unknown”</h3>
+                    <p>When PotatoMax asks for administrator rights, click <span class="ui">Yes</span>. Same reason: no certificate.</p>
+                </div>
+            </div>
+            <div class="hash">
+                Want to check your download is untouched? Run <code>Get-FileHash "PotatoMax Setup 2.0.0.exe"</code> in PowerShell. It should print:
+                <code><span class="todo">[PASTE HASH]</span></code>
+            </div>
+        </div>
+    </section>
+
+    <section id="faq">
+        <div class="narrow">
+            <div class="section-head">
+                <h2>Questions</h2>
+            </div>
+            <div class="faq">
+                <details>
+                    <summary>Is it safe?</summary>
+                    <p>Every change is something you could do yourself in Settings or the registry. PotatoMax makes a restore point first, keeps the original values, and advanced tweaks need a second confirmation. One-time cleanups delete files, and they're marked as such.</p>
+                </details>
+                <details>
+                    <summary>Will it make my PC faster?</summary>
+                    <p>On a PC that's never been tuned, usually yes: fewer things start at boot and run in the background. On a PC that's already lean, there may be little left to change. Either way, the scan shows you what it found before anything changes.</p>
+                </details>
+                <details>
+                    <summary>My antivirus flagged it.</summary>
+                    <p>Tools that change system settings and stop services sometimes trip antivirus rules, especially unsigned ones. Compare the file's SHA-256 with the one above. If it matches, the file is the one I published.</p>
+                </details>
+                <details>
+                    <summary>Can I get my money back?</summary>
+                    <p>No, all sales are final (except where your local law says otherwise). If PotatoMax doesn't work on your PC, write to me and I'll help. See the <a href="refund.html">refund policy</a>.</p>
+                </details>
+                <details>
+                    <summary>Does it send my data anywhere?</summary>
+                    <p>No scan results leave your PC. Activation sends your licence key and a one-way hash of your machine ID. The <a href="privacy.html">privacy policy</a> lists everything.</p>
+                </details>
+                <details>
+                    <summary>I'm getting a new PC.</summary>
+                    <p>In PotatoMax on the old PC, go to Settings and click <strong>Deactivate</strong>. That frees it for the new one.</p>
+                </details>
+                <details>
+                    <summary>Something broke.</summary>
+                    <p>Open PotatoMax and run <strong>Undo all</strong>, or use the restore point it created. Then write to <a href="mailto:[EMAIL]"><span class="todo">[EMAIL]</span></a> and I'll help.</p>
+                </details>
+            </div>
+        </div>
+    </section>
+</main>
+
+<footer class="site-footer">
+    <div class="wrap">
+        <span>© 2026 <span class="todo">[YOUR NAME]</span></span>
+        <nav aria-label="Legal">
+            <a href="refund.html">Refund policy</a>
+            <a href="terms.html">Terms</a>
+            <a href="privacy.html">Privacy</a>
+            <a href="mailto:[EMAIL]">Contact</a>
+        </nav>
+        <p class="tm">PotatoMax is not affiliated with Microsoft. Windows is a trademark of Microsoft Corporation.</p>
+    </div>
+</footer>
+
+</body>
+</html>

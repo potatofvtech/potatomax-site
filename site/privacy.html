@@ -1,0 +1,115 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Privacy policy · PotatoMax</title>
+<meta name="description" content="What PotatoMax keeps on your PC, and the few things it sends.">
+<meta name="theme-color" content="#FEF4E0">
+<link rel="icon" href="logo.svg" type="image/svg+xml">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="site-header">
+    <div class="wrap">
+        <a class="brand" href="./"><img src="logo.svg" alt="" width="38" height="38">PotatoMax</a>
+        <nav class="site-nav" aria-label="Main">
+            <a class="btn btn-buy small" href="./#pricing">Buy · from $14.99</a>
+        </nav>
+    </div>
+</header>
+
+<main class="legal">
+    <div class="narrow">
+        <h1>Privacy policy</h1>
+        <p class="updated">Last updated 17 October 2026</p>
+
+        <p class="summary"><strong>Short version:</strong> your scan results and settings stay on your PC. There's no analytics, advertising or tracking, in the app or on this website.</p>
+
+        <p><span class="todo">[YOUR NAME]</span> ("I") sells PotatoMax. This page explains what information the app and this website use, and why.</p>
+
+        <h2>What stays on your PC</h2>
+        <p>The scan, your settings, the list of what PotatoMax changed (so it can undo it) and its saved state live in <code>%APPDATA%\potatoai</code>. None of it is sent to me or anyone else.</p>
+
+        <h2>What leaves your PC, and why</h2>
+        <div class="table-scroll">
+            <table>
+                <thead>
+                    <tr><th scope="col">When</th><th scope="col">What is sent</th><th scope="col">To whom</th><th scope="col">Why</th></tr>
+                </thead>
+                <tbody>
+                    <tr>
+                        <td data-label="When">You buy</td>
+                        <td data-label="What is sent">Your name, email, payment details and country</td>
+                        <td data-label="To whom">Polar, the payment processor and merchant of record. I see your order, name, email and country in their dashboard; I never see card details.</td>
+                        <td data-label="Why">To take payment, send your receipt and key, and handle tax and refunds</td>
+                    </tr>
+                    <tr>
+                        <td data-label="When">You activate, and every 7 days</td>
+                        <td data-label="What is sent">Your licence key, a one-way hash of your Windows machine ID (it can't be turned back into a name or serial number), and the app version</td>
+                        <td data-label="To whom">My licence server, hosted on Cloudflare, which checks the key with Polar. Polar also receives the key and the hashed machine ID, which it stores with that activation.</td>
+                        <td data-label="Why">To confirm the key is valid and count your PCs. My server stores only a record linking a hash of the key and the device hash to the activation: no name or email.</td>
+                    </tr>
+                    <tr>
+                        <td data-label="When">You open the Dashboard</td>
+                        <td data-label="What is sent">A small "ping" to Google's public DNS server (8.8.8.8)</td>
+                        <td data-label="To whom">Google</td>
+                        <td data-label="Why">To measure network speed for the Dashboard card. Google can see your IP address, as any server you contact can. Nothing else is sent.</td>
+                    </tr>
+                    <tr>
+                        <td data-label="When">PotatoMax checks for updates</td>
+                        <td data-label="What is sent">An ordinary web request for the latest release, including the app version</td>
+                        <td data-label="To whom">GitHub, where releases are published</td>
+                        <td data-label="Why">To find out whether a newer version exists. GitHub can see your IP address.</td>
+                    </tr>
+                    <tr>
+                        <td data-label="When">You click "Buy"</td>
+                        <td data-label="What is sent">Your browser opens the pricing page, then the checkout page when you pick a plan</td>
+                        <td data-label="To whom">Polar</td>
+                        <td data-label="Why">To make the purchase</td>
+                    </tr>
+                </tbody>
+            </table>
+        </div>
+        <p>Cloudflare, Polar and GitHub may keep technical logs (such as IP addresses) under their own privacy policies.</p>
+
+        <h2>This website</h2>
+        <p>This site is a set of plain pages. It sets no cookies and loads no analytics, ads, fonts or scripts from anyone else. The company that hosts it may keep standard server logs, such as IP addresses and the pages requested, for security and to keep the site running.</p>
+
+        <h2>What I don't do</h2>
+        <ul>
+            <li>No analytics or telemetry in the app.</li>
+            <li>No advertising, and no selling or sharing of your data.</li>
+            <li>No collection of your scan results, file names, browsing, or your PC's settings.</li>
+        </ul>
+
+        <h2>How long it's kept</h2>
+        <p>Order records are kept as long as needed for taxes and refunds. Activation records are removed when you deactivate a PC. If you ask me to delete your data, I'll do that wherever I control it and ask Polar to do the same for the order data it holds, except where the law requires it to be kept.</p>
+
+        <h2>Your rights</h2>
+        <p>Depending on where you live, you can ask to see, correct or delete data about you, or complain to a data-protection regulator. Write to <a href="mailto:[EMAIL]"><span class="todo">[EMAIL]</span></a>.</p>
+
+        <h2>Children</h2>
+        <p>PotatoMax isn't aimed at children under 13.</p>
+
+        <h2>Changes</h2>
+        <p>If this policy changes, the date at the top changes too.</p>
+    </div>
+</main>
+
+<footer class="site-footer">
+    <div class="wrap">
+        <span>© 2026 <span class="todo">[YOUR NAME]</span></span>
+        <nav aria-label="Legal">
+            <a href="refund.html">Refund policy</a>
+            <a href="terms.html">Terms</a>
+            <a href="privacy.html" aria-current="page">Privacy</a>
+            <a href="mailto:[EMAIL]">Contact</a>
+        </nav>
+        <p class="tm">PotatoMax is not affiliated with Microsoft. Windows is a trademark of Microsoft Corporation.</p>
+    </div>
+</footer>
+
+</body>
+</html>
