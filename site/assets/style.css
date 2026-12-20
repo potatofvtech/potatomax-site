@@ -628,7 +628,8 @@ details p{font-size:15px}
 .cost strong{font-size:41px;font-weight:610;line-height:1.12;letter-spacing:-.012em}
 .discount{display:flex;align-items:center;gap:8px}
 .cost del{color:var(--muted);font-size:16px;line-height:1.2;text-decoration-thickness:1.5px;letter-spacing:0}
-.per-pc{align-self:flex-end;margin-bottom:7px;color:var(--muted);font-size:16px;line-height:1.2;letter-spacing:-.01em}
+.cost:has(.per-pc){flex-wrap:wrap;row-gap:9px}
+.per-pc{display:inline-flex;align-items:center;margin-right:100%;padding:0 11px;border:1px solid var(--line);border-radius:999px;background:var(--fine);color:var(--muted);font-size:13px;line-height:26px;letter-spacing:-.005em}
 .saving{display:inline-flex;align-items:center;justify-content:center;background:color-mix(in srgb,var(--ink) 87%,var(--bg));color:var(--bg);padding:0 7px;font-size:12px;font-weight:680;line-height:24px;letter-spacing:.015em;text-transform:uppercase;border-radius:7px}
 @container (max-width: 281px){
  .discount{flex-direction:column;gap:3px}
