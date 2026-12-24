@@ -842,3 +842,10 @@ html:has(.buy-dock.visible){scroll-padding-bottom:90px}
 .download-line a{display:inline-flex;align-items:center;gap:8px;font-weight:580;text-decoration:underline;text-underline-offset:4px}
 .download-line svg{width:17px;height:17px}
 .download-note{margin-top:6px;font-size:13px;opacity:.75}
+
+/* Free version strip under the plans */
+.free-plan{display:flex;align-items:center;justify-content:space-between;gap:24px;margin:0 0 30px;padding:22px clamp(16px,2.1vw,28px);border:1px solid var(--line);border-radius:21px;text-align:left}
+.free-plan h3{font-size:22px;line-height:1.2;font-weight:620;letter-spacing:-.04em}
+.free-plan p{margin-top:6px;font-size:16px;line-height:1.4;color:var(--muted)}
+.free-plan .choose{flex:none;width:auto;margin:0;padding:0 20px}
+@media(max-width:700px){.free-plan{flex-direction:column;align-items:stretch;gap:16px;padding:18px;border-radius:17px}.free-plan .choose{width:100%}}
