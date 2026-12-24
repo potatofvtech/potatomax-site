@@ -527,7 +527,7 @@ function setupViewer(){
   const dialog=$('#viewer'),image=$('img',dialog), zoom=$('[data-zoom]');
   const pane=$('.image-scroll',dialog);
   const sources=JSON.parse($('#images').textContent);
-  const pages=['Dashboard','Suggestions','Performance','Privacy','Gaming','Network','Cleanup','Settings','Help'];
+  const pages=['Dashboard','Suggestions','Performance','Privacy','Tidy up','Gaming','Network','Cleanup','Settings','Help'];
   let index=0, mode='dark';
   function magnify(on){
     pane.classList.toggle('zoom',on);
@@ -545,7 +545,7 @@ function setupViewer(){
     $('#image-title').setAttribute('aria-live','polite');
     $('[data-invert]').textContent=mode==='dark'?'View light':'View dark';
     image.alt='PotatoMax '+page+' screen in '+mode+' mode, from the sample build';
-    image.src='./assets/app/'+sources.find(file=>file.endsWith('-'+page.toLowerCase()+'-'+mode+'.webp'));
+    image.src='./assets/app/'+sources.find(file=>file.endsWith('-'+page.toLowerCase().replace(' ','-')+'-'+mode+'.webp'))+'?v=220';
   }
   function move(by){index=(index+by+pages.length)%pages.length;render()}
   for(const button of $$('[data-view]'))button.onclick=()=>{
