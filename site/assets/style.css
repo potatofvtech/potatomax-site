@@ -841,7 +841,7 @@ html:has(.buy-dock.visible){scroll-padding-bottom:90px}
 .download-line{margin-top:14px;font-size:15px}
 .download-line a{display:inline-flex;align-items:center;gap:8px;font-weight:580;text-decoration:underline;text-underline-offset:4px}
 .download-line svg{width:17px;height:17px}
-.download-note{margin-top:6px;font-size:13px;opacity:.75}
+.download-note{margin-top:6px;font-size:14px;color:var(--muted)}
 
 /* What is free and what needs a license */
 .license-note{display:flex;align-items:center;gap:10px;width:fit-content;max-width:100%;margin:18px auto 0;padding:11px 18px;border:1px solid color-mix(in srgb,var(--ink) 45%,var(--bg));border-radius:11px;background:var(--panel);font-size:16px;line-height:1.4;text-align:left}
@@ -864,3 +864,6 @@ html:has(.buy-dock.visible){scroll-padding-bottom:90px}
 .access.needs{border-color:color-mix(in srgb,var(--ink) 45%,var(--bg))}
 .access svg{width:13px;height:13px;stroke-width:2.2}
 @media(max-width:700px){.license-note{font-size:14px;padding:10px 13px}.compare{padding:18px;border-radius:17px}.compare table{font-size:14px}.compare td svg{width:14px;height:14px;margin-right:4px}.compare th[scope=col],.compare tbody td{width:27%}.compare-foot{flex-direction:column;align-items:stretch;gap:14px}.compare-foot .choose{width:100%}.access{margin:5px 6px 0 0}}
+.demo-locked{margin:2px 0 12px;color:var(--muted);font-size:15px;line-height:1.4}
+.film-end{flex-wrap:wrap}
+.film-end a.film-free{background:#222;color:#fff}
