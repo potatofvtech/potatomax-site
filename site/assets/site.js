@@ -545,7 +545,7 @@ function setupViewer(){
     $('#image-title').setAttribute('aria-live','polite');
     $('[data-invert]').textContent=mode==='dark'?'View light':'View dark';
     image.alt='PotatoMax '+page+' screen in '+mode+' mode, from the sample build';
-    image.src='./assets/app/'+sources.find(file=>file.endsWith('-'+page.toLowerCase().replace(' ','-')+'-'+mode+'.webp'))+'?v=220';
+    image.src='./assets/app/'+sources.find(file=>file.endsWith('-'+page.toLowerCase().replace(' ','-')+'-'+mode+'.webp'))+'?v=221';
   }
   function move(by){index=(index+by+pages.length)%pages.length;render()}
   for(const button of $$('[data-view]'))button.onclick=()=>{
